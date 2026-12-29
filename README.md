@@ -1,18 +1,16 @@
-# 👨‍💻 Full Stack Developer
+# Full Stack Developer
 
 Graduated as a **Systems Analyst** from *Instituto Tecnológico ORT*.  
-Experience in web application development using **JavaScript, TypeScript, Node.js, NextJS, and React**.  
+Experience in web application development using **JavaScript, TypeScript, Node.js, NextJS, React, cloud deployment, SQL/NoSQL Databases**.  
 
-Solid knowledge of:
 - REST APIs
 - Git version control
 - Systems design methodologies
 - Diagram modeling
 - Technical documentation
-
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - Frontend: React, Next.js, TypeScript, JavaScript
 - Backend: Node.js, REST APIs
