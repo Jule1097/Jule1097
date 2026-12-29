@@ -13,7 +13,7 @@ Experience in web application development using **JavaScript, TypeScript, Node.j
 ## Technical Skills
 
 - Frontend: React, Next.js, TypeScript, JavaScript
-- Backend: Node.js, REST APIs
+- Backend: Node.js, Express, REST APIs
 - Databases: SQL, NoSQL
 - Testing & Quality: Jest, Unit Testing, End-to-End, TDD
 - DevOps & Tools: Git, GitHub Actions, CI/CD, Docker, Jira,
